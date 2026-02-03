@@ -1,0 +1,43 @@
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+var React = __importStar(require("react"));
+var react_native_svg_1 = __importStar(require("react-native-svg"));
+var SvgFilters = function (props) { return (<react_native_svg_1.default width={24} height={24} viewBox="0 0 24 24" fill="none" {...props}>
+    <react_native_svg_1.Path d="M18 8C18 11.3137 15.3137 14 12 14C8.68629 14 6 11.3137 6 8C6 4.68629 8.68629 2 12 2C15.3137 2 18 4.68629 18 8Z" fill={props.primaryColor}/>
+    <react_native_svg_1.Path d="M5.03349 10.7837C3.22163 11.8163 2 13.7656 2 16.0002C2 19.3139 4.68629 22.0002 8 22.0002C11.3137 22.0002 14 19.3139 14 16.0002C14 15.7439 13.9839 15.4913 13.9527 15.2435C13.3301 15.4109 12.6755 15.5002 12 15.5002C8.84139 15.5002 6.13882 13.5477 5.03349 10.7837Z" fill={props.primaryColor}/>
+    <react_native_svg_1.Path d="M15.3866 14.6939C15.4611 15.1181 15.5 15.5546 15.5 16.0002C15.5 18.0909 14.6446 19.9817 13.2646 21.3419C14.0849 21.7627 15.0147 22.0002 16 22.0002C19.3137 22.0002 22 19.3139 22 16.0002C22 13.7656 20.7783 11.8163 18.9665 10.7837C18.2876 12.4813 17.0062 13.8728 15.3866 14.6939Z" fill={props.primaryColor}/>
+  </react_native_svg_1.default>); };
+exports.default = SvgFilters;

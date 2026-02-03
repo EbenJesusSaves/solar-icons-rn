@@ -1,0 +1,20 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Hospital = exports.Home = exports.Garage = exports.City = exports.Buildings3 = exports.Buildings2 = exports.Buildings = void 0;
+var Buildings_1 = require("./Buildings");
+Object.defineProperty(exports, "Buildings", { enumerable: true, get: function () { return __importDefault(Buildings_1).default; } });
+var Buildings2_1 = require("./Buildings2");
+Object.defineProperty(exports, "Buildings2", { enumerable: true, get: function () { return __importDefault(Buildings2_1).default; } });
+var Buildings3_1 = require("./Buildings3");
+Object.defineProperty(exports, "Buildings3", { enumerable: true, get: function () { return __importDefault(Buildings3_1).default; } });
+var City_1 = require("./City");
+Object.defineProperty(exports, "City", { enumerable: true, get: function () { return __importDefault(City_1).default; } });
+var Garage_1 = require("./Garage");
+Object.defineProperty(exports, "Garage", { enumerable: true, get: function () { return __importDefault(Garage_1).default; } });
+var Home_1 = require("./Home");
+Object.defineProperty(exports, "Home", { enumerable: true, get: function () { return __importDefault(Home_1).default; } });
+var Hospital_1 = require("./Hospital");
+Object.defineProperty(exports, "Hospital", { enumerable: true, get: function () { return __importDefault(Hospital_1).default; } });

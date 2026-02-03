@@ -1,0 +1,42 @@
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+var React = __importStar(require("react"));
+var react_native_svg_1 = __importStar(require("react-native-svg"));
+var SvgRoundedMagnifer = function (props) { return (<react_native_svg_1.default width={24} height={24} viewBox="0 0 24 24" fill="none" {...props}>
+    <react_native_svg_1.Path opacity={0.5} d="M20.1278 11.1429C20.1278 16.1924 16.0697 20.2858 11.0639 20.2858C6.05804 20.2858 2 16.1924 2 11.1429C2 6.09342 6.05804 2 11.0639 2C16.0697 2 20.1278 6.09342 20.1278 11.1429Z" fill={props.primaryColor}/>
+    <react_native_svg_1.Path fillRule="evenodd" clipRule="evenodd" d="M17.8196 19.7001C17.7303 18.6059 18.6359 17.6924 19.7206 17.7825C19.9087 17.7981 20.1339 17.8666 20.3632 17.9363C20.3853 17.943 20.4074 17.9497 20.4295 17.9564C20.4495 17.9624 20.4695 17.9685 20.4895 17.9745C20.7003 18.0378 20.9099 18.1008 21.0693 18.1869C21.9846 18.6813 22.28 19.8626 21.7068 20.7358C21.6069 20.8879 21.452 21.0436 21.2963 21.2003C21.2815 21.2151 21.2668 21.23 21.252 21.2449C21.2373 21.2598 21.2225 21.2747 21.2078 21.2896C21.0525 21.4467 20.8981 21.6029 20.7473 21.7036C19.8817 22.2819 18.7106 21.9838 18.2205 21.0606C18.1351 20.8998 18.0727 20.6883 18.0099 20.4758C18.0039 20.4556 17.9979 20.4354 17.9919 20.4152C17.9853 20.3929 17.9786 20.3706 17.972 20.3483C17.9029 20.117 17.835 19.8898 17.8196 19.7001Z" fill={props.primaryColor}/>
+  </react_native_svg_1.default>); };
+exports.default = SvgRoundedMagnifer;

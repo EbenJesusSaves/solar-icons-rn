@@ -1,0 +1,43 @@
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+var React = __importStar(require("react"));
+var react_native_svg_1 = __importStar(require("react-native-svg"));
+var SvgTrashBinMinimalistic2 = function (props) { return (<react_native_svg_1.default width={24} height={24} viewBox="0 0 24 24" fill="none" {...props}>
+    <react_native_svg_1.Path d="M9.87778 4.24993C10.187 3.37503 11.0214 2.75 11.9999 2.75C12.9784 2.75 13.8129 3.37503 14.1221 4.24993C14.2601 4.64047 14.6886 4.84517 15.0792 4.70713C15.4697 4.56909 15.6744 4.1406 15.5364 3.75007C15.0219 2.29459 13.6339 1.25 11.9999 1.25C10.366 1.25 8.97795 2.29459 8.46352 3.75007C8.32548 4.1406 8.53017 4.56909 8.92071 4.70713C9.31125 4.84517 9.73974 4.64047 9.87778 4.24993Z" fill={props.primaryColor}/>
+    <react_native_svg_1.Path d="M2.74991 6C2.74991 5.58579 3.08569 5.25 3.49991 5.25H20.5C20.9142 5.25 21.25 5.58579 21.25 6C21.25 6.41421 20.9142 6.75 20.5 6.75H3.49991C3.08569 6.75 2.74991 6.41421 2.74991 6Z" fill={props.primaryColor}/>
+    <react_native_svg_1.Path d="M5.11677 7.75166C5.53006 7.72411 5.88744 8.03681 5.91499 8.45011L6.37493 15.3492C6.46479 16.6971 6.52882 17.6349 6.66939 18.3405C6.80574 19.025 6.99607 19.3873 7.26948 19.6431C7.5429 19.8988 7.91705 20.0647 8.60906 20.1552C9.32246 20.2485 10.2625 20.25 11.6133 20.25H12.3867C13.7375 20.25 14.6775 20.2485 15.3909 20.1552C16.0829 20.0647 16.4571 19.8988 16.7305 19.6431C17.0039 19.3873 17.1942 19.025 17.3306 18.3405C17.4712 17.6349 17.5352 16.6971 17.625 15.3492L18.085 8.45011C18.1125 8.03681 18.4699 7.72411 18.8832 7.75166C19.2965 7.77921 19.6092 8.13659 19.5817 8.54989L19.1182 15.5016C19.0327 16.7844 18.9637 17.8205 18.8017 18.6336C18.6333 19.4789 18.3469 20.185 17.7553 20.7384C17.1637 21.2919 16.4401 21.5307 15.5855 21.6425C14.7634 21.75 13.725 21.75 12.4394 21.75H11.5606C10.275 21.75 9.23654 21.75 8.4145 21.6425C7.55985 21.5307 6.8363 21.2919 6.24471 20.7384C5.65311 20.185 5.36669 19.4789 5.19829 18.6336C5.03632 17.8205 4.96726 16.7844 4.88176 15.5016L4.41832 8.54989C4.39076 8.13659 4.70347 7.77921 5.11677 7.75166Z" fill={props.primaryColor}/>
+  </react_native_svg_1.default>); };
+exports.default = SvgTrashBinMinimalistic2;
